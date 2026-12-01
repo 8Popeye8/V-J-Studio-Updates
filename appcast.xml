@@ -7,14 +7,7 @@
       <title>VJ Studio Beta 3</title>
       <sparkle:version>3</sparkle:version>
       <sparkle:shortVersionString>1.0 Beta 3</sparkle:shortVersionString>
-      <description><![CDATA[
-        <h2>Что нового в Beta 3</h2>
-        <ul>
-          <li>Новая красивая иконка VJ Studio.</li>
-          <li>Автоматические уведомления об обновлениях.</li>
-          <li>Возможность отключения проверок во время выступлений.</li>
-        </ul>
-      ]]></description>
+      <description>Новая иконка и автоматические уведомления об обновлениях.</description>
       <enclosure
         url="https://github.com/8Popeye8/V-J-Studio-Updates/releases/download/v1.0-beta3/VJStudio-1.0-beta3.zip"
         sparkle:edSignature="PjFlYRe1VilI8mOwK0x8qkjQ9wXyXmvRucIPQUr++cHe8ljrrEi8XMexVdp1fkEojjEvK0jHC/vSPC86y9UaCQ=="
