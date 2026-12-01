@@ -2,5 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>VJ Studio Updates</title>
+    <item>
+      <title>VJ Studio Beta 2</title>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <description>VJ Studio Beta 2</description>
+      <enclosure
+        url="https://github.com/8Popeye8/V-J-Studio-Updates/releases/download/v1.0-beta2/VJStudio-1.0-beta2.zip"
+        sparkle:edSignature="L9lSKHtOlQknYUZI6S8zvmD7lt5rAjh2VpGC/WrlRmxmsHXULabaiEy9LUT+3VNEz9BTEon6HXdPBtArLHHTCA=="
+        length="37332723"
+        type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
